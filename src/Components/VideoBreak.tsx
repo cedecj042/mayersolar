@@ -11,7 +11,7 @@ export default function VideoBreak({ isDark }: VideoBreakProps) {
         <div className="relative flex min-h-[65vh] items-end p-7 sm:p-12 lg:p-16">
           <div className="max-w-3xl text-white">
             <p className="mb-3 text-xs font-bold uppercase tracking-[.22em] text-sun-gold">Residential energy</p>
-            <h2 className="text-3xl font-semibold leading-[1.05] tracking-[-.035em] sm:text-5xl lg:text-6xl">One home at a time.</h2>
+            <h2 className="text-xl font-semibold leading-tight tracking-[-.035em] sm:text-2xl lg:text-3xl">One home at a time.</h2>
           </div>
         </div>
       </div>

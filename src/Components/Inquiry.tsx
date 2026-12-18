@@ -17,7 +17,7 @@ export default function Inquiry({ isDark }: InquiryProps) {
         <div className="grid gap-14 lg:grid-cols-[1fr_.9fr] lg:gap-20">
           <div>
             <p className={`mb-3 text-xs font-bold uppercase tracking-[.22em] ${isDark ? 'text-sun-gold' : 'text-mayer-blue'}`}>Contact Mayer</p>
-            <h2 className="max-w-xl text-3xl font-semibold leading-[1.05] tracking-[-.035em] sm:text-4xl lg:text-5xl">Start with your home.</h2>
+            <h2 className="max-w-xl text-xl font-semibold leading-tight tracking-[-.035em] sm:text-2xl lg:text-3xl">Start with your home.</h2>
 
             {submitted ? (
               <div className={`mt-12 p-8 ${isDark ? 'bg-white/10' : 'bg-white/70'}`}>

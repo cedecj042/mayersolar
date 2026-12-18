@@ -36,14 +36,13 @@ export default function Impact({ isDark }: ImpactProps) {
       ref={section}
       className={`relative z-10 overflow-hidden px-6 py-24 transition-colors duration-700 lg:px-12 lg:py-28 ${isDark ? 'bg-mayer-blue text-white' : 'bg-cloud text-night'}`}
     >
-      <div className={`pointer-events-none absolute -right-8 top-6 text-[clamp(8rem,22vw,22rem)] font-bold leading-none tracking-[-.1em] ${isDark ? 'text-white/[.025]' : 'text-mayer-blue/[.035]'}`}>90</div>
       <div className={`pointer-events-none absolute left-1/2 top-1/2 h-[32rem] w-[32rem] -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl ${isDark ? 'bg-sky/10' : 'bg-white/50'}`} />
       <div className="relative mx-auto max-w-7xl">
         <header className="impact-heading">
           <p className={`mb-3 text-xs font-bold uppercase tracking-[.22em] ${isDark ? 'text-sun-gold' : 'text-mayer-blue'}`}>
             Solar impact
           </p>
-          <h2 className="max-w-2xl text-3xl font-semibold leading-[1.05] tracking-[-.035em] sm:text-4xl lg:text-5xl">
+          <h2 className="max-w-2xl text-xl font-semibold leading-tight tracking-[-.035em] sm:text-2xl lg:text-3xl">
             Three measurable benefits.
           </h2>
         </header>

@@ -74,7 +74,7 @@ export default function SolarPowerCalculator({ isDark }: SolarPowerCalculatorPro
       <div className="mx-auto max-w-7xl">
         <header className="mb-12 max-w-3xl">
           <p className={`mb-3 text-xs font-bold uppercase tracking-[.22em] ${isDark ? 'text-sun-gold' : 'text-mayer-blue'}`}>Solar calculator</p>
-          <h2 className="text-3xl font-semibold leading-[1.05] tracking-[-.035em] sm:text-4xl lg:text-5xl">Estimate your solar needs.</h2>
+          <h2 className="text-xl font-semibold leading-tight tracking-[-.035em] sm:text-2xl lg:text-3xl">Estimate your solar needs.</h2>
         </header>
 
         <div className={`grid border lg:grid-cols-[.9fr_1.1fr] ${isDark ? 'border-white/20' : 'border-night/15'}`}>
